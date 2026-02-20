@@ -4,7 +4,7 @@
     "i18n": "langnostic translate"
   },
   "dependencies": {
-    "langnostic": "^0.0.7"
+    "langnostic": "^0.0.10"
   },
   "devDependencies": {
     "prettier": "^3.5.3",
